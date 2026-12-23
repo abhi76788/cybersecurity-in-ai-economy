@@ -111,7 +111,7 @@ function showItem(index) {
   one('.media-nav span').textContent = `${selected+1} / ${group.length}`
   if (type === 'video') {
     media.controls = media.playsInline = media.autoplay = true
-    media.poster = src.replace('.mp4','-poster.webp')
+    media.poster = one('img', group[selected]).src
     media.setAttribute('aria-label',title)
   } else {
     media.alt = title

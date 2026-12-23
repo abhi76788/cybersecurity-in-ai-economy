@@ -258,3 +258,46 @@ body[data-page="impact"] .numbers{padding-top:56px;padding-bottom:0}
  .experience-group dl>div{break-inside:avoid}
 }
 
+/* Programme partners and Year 1 outcomes */
+.programme-logos > img{width:11%;height:clamp(44px,6vw,86px);object-fit:contain}
+.programme-logos > .ministry{width:23%}
+.programme-logos > .orion{width:16%}
+.numbers .statrow{grid-template-columns:repeat(3,minmax(0,1fr))}
+.statrow .stat span{max-width:100%;text-wrap:balance}
+.impact-link{text-align:center;margin-top:-26px;padding-bottom:32px}
+.partner-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.partner-cards article{display:flex;align-items:flex-start;gap:22px;padding:28px;border-radius:16px;border:1px solid var(--line);border-top:4px solid var(--sun)}
+.partner-cards img{width:26%;height:92px;object-fit:contain}
+.partner-cards h3{font-weight:bold;margin-bottom:6px}
+.partner-cards strong{font-size:15px}
+.partner-cards p{color:var(--text);margin-top:10px;font-size:16px}
+#faculty-development figure{margin-top:28px}
+.grid3.films{grid-template-columns:repeat(4,minmax(0,1fr))}
+h2+.films{margin-top:32px}
+.films .film{align-self:start}
+.films .thumb{aspect-ratio:1.24}
+.films .thumb img{object-position:50% 27%}
+.films .film strong{font-size:clamp(20px,1.5vw,25px)}
+.socials{display:flex;flex-wrap:wrap;gap:6px 15px;font-size:15px}
+.social .icon{width:14px}
+.gallery button{isolation:isolate}
+.gallery button img{z-index:0}
+@media(max-width:1000px){
+ .grid3.films{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .partner-cards article{display:block}
+ .partner-cards img{width:140px;margin-bottom:14px;object-position:left center}
+}
+@media(max-width:700px){
+ .numbers .statrow,.grid3.films{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}
+ .partner-cards{grid-template-columns:1fr}
+ .partner-cards article{padding:22px}
+ .programme-logos > img{height:44px}
+ .partnerRow .programme-logos .mark{width:20%}
+ .programme-logos > .ministry{width:26%}
+ .films .thumb{aspect-ratio:.84}
+ .films .thumb .circle{bottom:10px;left:8px;width:32px;height:32px}
+ .films .thumb small{right:7px;bottom:10px;font-size:12px}
+ .films .film strong{font-size:18px;line-height:1.25}
+ .films .film>span:last-child{font-size:14px}
+ .gallery button span{font-size:15px;padding-inline:4px}
+}
